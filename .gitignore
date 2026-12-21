@@ -1,0 +1,32 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Uploaded PDF files
+backend/uploads/*
+
+# ChromaDB
+backend/chroma_db/
+
+# Database files
+*.db
+*.sqlite3
+
+# Frontend Dependencies
+frontend/node_modules/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
