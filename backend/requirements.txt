@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+streamlit
+pymupdf
+google-genai
+python-dotenv
+sentence-transformers
+chromadb
+psycopg[binary]
+sqlalchemy
+pydantic
+pytest
+httpx

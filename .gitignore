@@ -30,3 +30,22 @@ frontend/node_modules/
 
 # System files
 .DS_Store
+
+# Build files
+frontend/dist/
+
+# Test reports and cache
+frontend/test-results/
+frontend/playwright-report/
+.pytest_cache/
+.coverage
+
+# Logs
+*.log
+
+# Python environments and cache
+.mypy_cache/
+.ruff_cache/
+
+# Backup files
+*.backup
